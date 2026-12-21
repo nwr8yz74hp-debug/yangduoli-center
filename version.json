@@ -1,9 +1,13 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-center/releases/download/v1.4/yangduoli-center.apk",
-  "notes": "目录新增羊多力信箱：接收羊多力发来的消息。",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-center/releases/download/v1.5/yangduoli-center.apk",
+  "notes": "修复在中心内安装应用提示「安装包已损坏」。",
   "history": [
+    {
+      "versionName": "1.5",
+      "notes": "修复中心内安装损坏问题"
+    },
     {
       "versionName": "1.4",
       "notes": "目录新增羊多力信箱"
