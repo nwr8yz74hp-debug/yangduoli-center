@@ -1,10 +1,28 @@
 {
   "apps": [
-    {"name": "天气", "pkg": "com.li.weather", "repo": "weather-app",
-     "desc": "简约拟物风 · 逐小时/15天预报 · 空气质量 · 桌面小组件"},
-    {"name": "链接世界", "pkg": "com.li.linkworld", "repo": "linkworld",
-     "desc": "机场订阅 · 自动检测选最快 · 规则分流 · 隐藏真实 IP"},
-    {"name": "羊多力应用中心", "pkg": "com.li.appcenter", "repo": "yangduoli-center",
-     "desc": "本应用 · 在这里统一更新上面两个应用"}
+    {
+      "name": "天气",
+      "pkg": "com.li.weather",
+      "repo": "weather-app",
+      "desc": "简约拟物风 · 逐小时/15天预报 · 空气质量 · 桌面小组件"
+    },
+    {
+      "name": "链接世界",
+      "pkg": "com.li.linkworld",
+      "repo": "linkworld",
+      "desc": "机场订阅 · 自动检测选最快 · 规则分流 · 隐藏真实 IP"
+    },
+    {
+      "name": "羊多力应用中心",
+      "pkg": "com.li.appcenter",
+      "repo": "yangduoli-center",
+      "desc": "本应用 · 在这里统一更新上面两个应用"
+    },
+    {
+      "name": "羊多力信箱",
+      "pkg": "com.li.mailbox",
+      "repo": "yangduoli-mailbox",
+      "desc": "接收羊多力发来的消息 · 通知提醒"
+    }
   ]
 }
