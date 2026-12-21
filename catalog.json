@@ -19,10 +19,10 @@
       "desc": "本应用 · 在这里统一更新上面两个应用"
     },
     {
-      "name": "羊多力信箱",
+      "name": "羊聊",
       "pkg": "com.li.mailbox",
       "repo": "yangduoli-mailbox",
-      "desc": "接收羊多力发来的消息 · 通知提醒"
+      "desc": "和羊多力双向聊天 · 发消息和文件 · 通知提醒"
     }
   ]
 }
