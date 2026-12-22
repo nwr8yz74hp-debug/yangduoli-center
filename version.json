@@ -1,9 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-center/releases/download/v1.5/yangduoli-center.apk",
-  "notes": "修复在中心内安装应用提示「安装包已损坏」。",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-center/releases/download/v1.6/yangduoli-center.apk",
+  "notes": "上架新游戏：丛林突击3D（50关）。",
   "history": [
+    {
+      "versionName": "1.6",
+      "notes": "上架丛林突击3D"
+    },
     {
       "versionName": "1.5",
       "notes": "修复中心内安装损坏问题"
