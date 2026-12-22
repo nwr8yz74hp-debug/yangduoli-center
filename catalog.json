@@ -23,6 +23,12 @@
       "pkg": "com.li.mailbox",
       "repo": "yangduoli-mailbox",
       "desc": "和羊多力双向聊天 · 发消息和文件 · 通知提醒"
+    },
+    {
+      "name": "丛林突击3D",
+      "pkg": "com.li.contra3d",
+      "repo": "contra3d",
+      "desc": "3D横版射击闯关 · 50关 · 每10关Boss"
     }
   ]
 }
