@@ -1,9 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-center/releases/download/v1.6/yangduoli-center.apk",
-  "notes": "上架新游戏：丛林突击3D（50关）。",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-center/releases/download/v1.7/yangduoli-center.apk",
+  "notes": "仿苹果 App Store 改版：「今天」大标题、精选大卡、搜索应用、列表右侧获取/更新/打开胶囊按钮、底部标签栏；点应用行看详情/更新日志/管理。丛林突击已下架，干票大的图标补齐。",
   "history": [
+    {
+      "versionName": "1.7",
+      "notes": "仿苹果 App Store 改版：「今天」大标题、精选大卡、搜索应用、列表右侧获取/更新/打开胶囊按钮、底部标签栏；点应用行看详情/更新日志/管理。丛林突击已下架，干票大的图标补齐。"
+    },
     {
       "versionName": "1.6",
       "notes": "上架丛林突击3D"
