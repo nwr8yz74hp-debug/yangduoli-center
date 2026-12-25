@@ -1,16 +1,12 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-center/releases/download/v1.8/yangduoli-center.apk",
-  "notes": "仿苹果 App Store 改版：「今天」大标题、精选大卡、搜索应用、列表右侧获取/更新/打开胶囊按钮、底部标签栏；点应用行看详情/更新日志/管理。下架丛林突击和羊聊（羊聊已整合到干票大的），干票大的图标补齐。直接更新到 v1.8 即可。",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-center/releases/download/v1.9/yangduoli-center.apk",
+  "notes": "仿苹果 App Store 改版：「今天」大标题、精选大卡、搜索应用、列表右侧获取/更新/打开胶囊按钮、底部标签栏；点应用行看详情/更新日志/管理。下架丛林突击和羊聊（羊聊已整合到干票大的），干票大的图标补齐。直接更新到 v1.9 即可。",
   "history": [
     {
-      "versionName": "1.8",
-      "notes": "仿苹果 App Store 改版：「今天」大标题、精选大卡、搜索应用、列表右侧获取/更新/打开胶囊按钮、底部标签栏；点应用行看详情/更新日志/管理。下架丛林突击和羊聊（羊聊已整合到干票大的），干票大的图标补齐。直接更新到 v1.8 即可。"
-    },
-    {
-      "versionName": "1.7",
-      "notes": "仿苹果 App Store 改版：「今天」大标题、精选大卡、搜索应用、列表右侧获取/更新/打开胶囊按钮、底部标签栏；点应用行看详情/更新日志/管理。丛林突击已下架，干票大的图标补齐。"
+      "versionName": "1.9",
+      "notes": "仿苹果 App Store 改版：「今天」大标题、精选大卡、搜索应用、列表右侧获取/更新/打开胶囊按钮、底部标签栏；点应用行看详情/更新日志/管理。下架丛林突击和羊聊（羊聊已整合到干票大的），干票大的图标补齐。直接更新到 v1.9 即可。"
     },
     {
       "versionName": "1.6",
