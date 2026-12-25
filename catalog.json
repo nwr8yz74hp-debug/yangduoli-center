@@ -19,12 +19,6 @@
       "desc": "本应用 · 在这里统一安装和更新全部应用"
     },
     {
-      "name": "羊聊",
-      "pkg": "com.li.mailbox",
-      "repo": "yangduoli-mailbox",
-      "desc": "和羊多力双向聊天 · 发消息和文件 · 通知提醒"
-    },
-    {
       "name": "干票大的",
       "pkg": "com.li.ganpiaoda",
       "repo": "ganpiaoda",
