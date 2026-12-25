@@ -29,6 +29,12 @@
       "pkg": "com.li.contra3d",
       "repo": "contra3d",
       "desc": "3D横版射击闯关 · 50关 · 每10关Boss"
+    },
+    {
+      "name": "干票大的",
+      "pkg": "com.li.ganpiaoda",
+      "repo": "ganpiaoda",
+      "desc": "公司工作台 · 总览/团队/黑板/KPI/档案 · 粉丝与赚钱项目"
     }
   ]
 }
