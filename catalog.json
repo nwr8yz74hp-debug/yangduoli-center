@@ -23,6 +23,12 @@
       "pkg": "com.li.ganpiaoda",
       "repo": "ganpiaoda",
       "desc": "钉钉风工作台 · 消息/工作台/通讯录/我的 · 待办打卡日程审批公告"
+    },
+    {
+      "name": "羊多力下载器",
+      "pkg": "com.li.yangdl",
+      "repo": "yangdl",
+      "desc": "断点续传网页视频下载 · 多线程分段 · m3u8合并 · 批量添加"
     }
   ]
 }
