@@ -29,6 +29,12 @@
       "pkg": "com.li.yangdl",
       "repo": "yangdl",
       "desc": "断点续传网页视频下载 · 多线程分段 · m3u8合并 · 批量添加"
+    },
+    {
+      "name": "中国的每时每刻",
+      "pkg": "com.li.meishimeike",
+      "repo": "meishimeike",
+      "desc": "中国大事记 · 2020年至今年月日展开 · 官方出处"
     }
   ]
 }
