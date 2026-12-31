@@ -1,9 +1,13 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-center/releases/download/v1.11/yangduoli-center.apk",
-  "notes": "修复看不到新版：更新检测新增 statically/gcore 两个镜像源并加防缓存参数，目录多源合并，不再被单个 CDN 缓存滞留挡住新版。直接更新到 v1.11 即可。",
+  "versionCode": 13,
+  "versionName": "1.12",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-center/releases/download/v1.12/yangduoli-center.apk",
+  "notes": "修复看不到新版：更新检测/目录/每日提醒新增 gh-proxy.org、ghfile.geekertao.top 两个实时镜像，七源并行取最高版，不再被 CDN 旧缓存挡住。直装 v1.12 一次，之后更新自动可见。",
   "history": [
+    {
+      "versionName": "1.12",
+      "notes": "修复看不到新版：更新检测/目录/每日提醒新增 gh-proxy.org、ghfile.geekertao.top 两个实时镜像，七源并行取最高版，不再被 CDN 旧缓存挡住。直装 v1.12 一次，之后更新自动可见。"
+    },
     {
       "versionName": "1.11",
       "notes": "修复看不到新版：更新检测新增 statically/gcore 两个镜像源并加防缓存参数，目录多源合并，不再被单个 CDN 缓存滞留挡住新版。直接更新到 v1.11 即可。"
