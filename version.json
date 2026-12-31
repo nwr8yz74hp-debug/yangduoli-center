@@ -1,9 +1,13 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-center/releases/download/v1.10/yangduoli-center.apk",
-  "notes": "补齐图标：「中国的每时每刻」红时钟图标、羊多力下载器图标内置进应用中心，不再显示默认图标。直接更新到 v1.10 即可。",
+  "versionCode": 12,
+  "versionName": "1.11",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/yangduoli-center/releases/download/v1.11/yangduoli-center.apk",
+  "notes": "修复看不到新版：更新检测新增 statically/gcore 两个镜像源并加防缓存参数，目录多源合并，不再被单个 CDN 缓存滞留挡住新版。直接更新到 v1.11 即可。",
   "history": [
+    {
+      "versionName": "1.11",
+      "notes": "修复看不到新版：更新检测新增 statically/gcore 两个镜像源并加防缓存参数，目录多源合并，不再被单个 CDN 缓存滞留挡住新版。直接更新到 v1.11 即可。"
+    },
     {
       "versionName": "1.10",
       "notes": "补齐图标：「中国的每时每刻」红时钟图标、羊多力下载器图标内置进应用中心，不再显示默认图标。直接更新到 v1.10 即可。"
